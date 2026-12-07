@@ -1,0 +1,263 @@
+{
+  "nav": {
+    "product": "The drops",
+    "features": "Sizes and fit",
+    "how": "How ordering works",
+    "pricing": "Prices",
+    "faq": "FAQ",
+    "cta": "See Thursday's drop",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Drop 41 · Thursday 8pm",
+    "title": "Sneakers worth the queue",
+    "subtitle": "Horizon runs one limited pair a week, in real sizes, with the box and the receipt. No resale markup, no lottery you never win. Order, pay on delivery if you like, and try them on at the door.",
+    "proof": "40 pairs a drop · sizes 39 to 46 · 2-day delivery",
+    "trust": "4,100 pairs delivered since 2023",
+    "photoAlt": "A pair of sneakers on a concrete step",
+    "caption": "Drop 40, sold out in 19 minutes"
+  },
+  "panel": {
+    "label": "This week",
+    "note": "Each pair ships with its box, receipt and a 14-day return label.",
+    "items": [
+      {
+        "name": "Court Low, bone",
+        "meta": "Sizes 40-45 · 18 pairs left",
+        "value": "EGP 3,900"
+      },
+      {
+        "name": "Runner 90, ink",
+        "meta": "Sizes 39-44 · 6 pairs left",
+        "value": "EGP 4,250"
+      },
+      {
+        "name": "Trail Mid, rust",
+        "meta": "Sizes 41-46 · 22 pairs",
+        "value": "EGP 4,600"
+      },
+      {
+        "name": "Court Low, black",
+        "meta": "Sold out · restock in 3 weeks",
+        "value": "Waitlist"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "4,100",
+        "label": "pairs delivered since 2023"
+      },
+      {
+        "value": "19 min",
+        "label": "the fastest drop to sell out"
+      },
+      {
+        "value": "2 days",
+        "label": "delivery inside Egypt"
+      },
+      {
+        "value": "14",
+        "label": "days to return, worn once or not"
+      }
+    ],
+    "note": "Sizes run true to EU. Half sizes on request."
+  },
+  "problem": {
+    "eyebrow": "Why Horizon",
+    "title": "Buying sneakers here is a gamble",
+    "text": "Sizes that do not exist, photos that are not the pair, and a seller who stops answering after the transfer. A drop should be simple: the pair, the size, the price, the day.",
+    "items": [
+      {
+        "title": "The actual pair",
+        "text": "Every photo on the page is the pair in the warehouse, shot that week, not a stock image from the brand."
+      },
+      {
+        "title": "Real size run",
+        "text": "We list the sizes we have, per pair. If 44 is gone, the page says so before you pay."
+      },
+      {
+        "title": "Pay how you like",
+        "text": "Card, wallet or cash at the door. Try them on before you pay, and send them back within 14 days."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Sizes and fit",
+    "title": "Before you pick a size",
+    "items": [
+      {
+        "title": "True to EU size",
+        "text": "Our pairs run standard EU. If you are between sizes, take the larger one."
+      },
+      {
+        "title": "Width notes",
+        "text": "Each pair lists whether it fits narrow, standard or wide, measured on a real foot."
+      },
+      {
+        "title": "Try at the door",
+        "text": "The courier waits while you try them on. Wrong size, no payment."
+      },
+      {
+        "title": "Half sizes",
+        "text": "Ask on WhatsApp before the drop and we hold a half size if we have it."
+      },
+      {
+        "title": "Care card",
+        "text": "Every box includes how to clean the material it is made of."
+      },
+      {
+        "title": "Restock alerts",
+        "text": "Join the list for one pair and you get a message when your size is back."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "How ordering works",
+    "title": "Thursday, in three steps",
+    "items": [
+      {
+        "title": "Join the drop list",
+        "text": "One message on Thursday at 7:45pm with the pairs, the sizes and the prices. No spam between drops."
+      },
+      {
+        "title": "Pick your pair and size",
+        "text": "Reply with the pair and size. We hold it for 30 minutes while you pay or choose cash on delivery."
+      },
+      {
+        "title": "Try at the door",
+        "text": "The courier waits. Keep them or hand them back, and the return label is already in the box."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Buyers",
+    "title": "What people say after the drop",
+    "items": [
+      {
+        "quote": "Ordered at 8:02, had them Friday afternoon, size 43 fit exactly as the width note said. First time a drop did not feel like a gamble.",
+        "name": "Youssef Adel",
+        "role": "Cairo, 6 pairs in",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "I sent back a 40 for a 41 and the courier brought the swap the same week. No argument, no shipping fee.",
+        "name": "Nada Sherif",
+        "role": "Alexandria",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prices",
+    "title": "What a pair costs",
+    "subtitle": "One price per pair, delivery included inside Cairo and Giza. No resale markup, no surprise fees at the door.",
+    "monthly": "Card",
+    "yearly": "Cash on delivery",
+    "yearlyNote": "Same price",
+    "note": "Prices in EGP, delivery included.",
+    "popular": "This week's pair",
+    "tiers": [
+      {
+        "name": "Court Low",
+        "desc": "Leather, bone or black",
+        "priceMonthly": "EGP 3,900",
+        "priceYearly": "EGP 3,900",
+        "period": "per pair",
+        "features": [
+          "Sizes 39-46",
+          "Leather upper",
+          "Box and receipt",
+          "14-day return"
+        ],
+        "cta": "See the drop"
+      },
+      {
+        "name": "Runner 90",
+        "desc": "Mesh, ink",
+        "priceMonthly": "EGP 4,250",
+        "priceYearly": "EGP 4,250",
+        "period": "per pair",
+        "features": [
+          "Sizes 39-44",
+          "Mesh upper",
+          "Box and receipt",
+          "14-day return",
+          "Half sizes on request"
+        ],
+        "cta": "See the drop"
+      },
+      {
+        "name": "Trail Mid",
+        "desc": "Suede, rust",
+        "priceMonthly": "EGP 4,600",
+        "priceYearly": "EGP 4,600",
+        "period": "per pair",
+        "features": [
+          "Sizes 41-46",
+          "Suede upper",
+          "Box and receipt",
+          "14-day return"
+        ],
+        "cta": "See the drop"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before the drop",
+    "items": [
+      {
+        "q": "Where do you deliver?",
+        "a": "Anywhere in Egypt in two days, Cairo and Giza next day. Delivery is included in the price."
+      },
+      {
+        "q": "Can I return a pair?",
+        "a": "Yes, within 14 days, worn indoors only, with the box. The return label is in the box and the courier collects."
+      },
+      {
+        "q": "Are these original pairs?",
+        "a": "Yes, with the box, the receipt and the brand tags. If anything is off, send it back and we refund in full."
+      }
+    ]
+  },
+  "final": {
+    "title": "Thursday, 8pm",
+    "text": "Forty pairs, real sizes, delivered in two days. Join the list and get the drop first.",
+    "cta": "Join the drop list",
+    "note": "One message a week · No spam · Leave any time",
+    "photoAlt": "Sneaker boxes stacked in a stockroom"
+  },
+  "form": {
+    "label": "WhatsApp number",
+    "placeholder": "+20 100 000 0000",
+    "button": "Join the drop list",
+    "errorRequired": "Enter your number to join the drop list.",
+    "errorEmail": "That number does not look right. Check it and try again.",
+    "success": "You are on the list. Thursday at 7:45pm you get the pairs, sizes and prices.",
+    "privacyNote": "We use your number only for the weekly drop message."
+  },
+  "footer": {
+    "tagline": "One limited sneaker drop a week, real sizes, delivered across Egypt in two days.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Horizon keeps only the number you give for drop messages and deletes it on request.",
+    "termsText": "This is a demo terms notice. Pairs can be returned within 14 days unworn outdoors, with the box and the receipt."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your size and your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Drop 41",
+    "backTop": "Back to top"
+  }
+}
